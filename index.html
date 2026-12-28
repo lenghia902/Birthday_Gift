@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gửi Quỳnh Vy 🎂</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="starfield" id="starfield" aria-hidden="true"></div>
+<section class="scr on" id="s0"><p class="eyebrow">Gửi Quỳnh Vy</p><h1>Có một điều bất ngờ<br>đang chờ cậu</h1><p class="sub">Trả lời vài câu hỏi nhỏ nhé, không có đáp án sai đâu.<br>Nhớ bật âm thanh nha 🔊</p><button class="btn" id="go">Bắt đầu</button></section>
+<section class="scr" id="s1"><div class="dots" id="dots"></div><h2 id="q"></h2><div id="opts"></div><div id="cw" hidden><input id="ci" maxlength="80" placeholder="Điều ước của cậu là…"><button class="btn" id="cb">Gửi điều ước</button></div><p class="fb" id="fb"></p></section>
+<section class="scr" id="s2"><h2>Thổi nến nào! 🎂</h2><p class="sub" id="mh">Cho phép dùng mic rồi thổi thật mạnh, hoặc chạm vào từng số cũng được</p><div class="cake" id="cake"><div class="pl"></div><div class="t t1"></div><div class="t t2"></div></div><div class="bar"><i id="bar"></i></div></section>
+<section class="scr" id="s3"><p class="sub"> Chạm vào để mở nhé</p><div class="gift" id="gift"><div class="box"></div><div class="lid"></div></div></section>
+<section class="scr" id="s4">
+    <div class="paper">
+        <p id="wish"></p>
+    </div>
+
+    <div class="voice-card" id="voiceCard" hidden>
+        <div class="cassette" aria-hidden="true">
+            <div class="cassette-label">A LITTLE MESSAGE</div>
+            <div class="cassette-window">
+                <span class="cassette-reel"></span>
+                <span class="tape-line"></span>
+                <span class="cassette-reel"></span>
+            </div>
+        </div>
+
+        <div class="voice-content">
+            <p class="voice-title">Một lời nhắn dành cho cậu 💗</p>
+            <button class="btn voice-btn" id="voiceBtn" type="button"
+                    aria-label="Phát lời nhắn" title="Phát lời nhắn">▶</button>
+            <span class="sr-only" id="voiceStatus" aria-live="polite"></span>
+        </div>
+
+        <audio id="voiceAudio" src="audio/voice.m4a" preload="metadata"></audio>
+    </div>
+
+    <button class="btn" id="n1" hidden>Còn một hộp nhỏ nữa 🎁</button>
+</section>
+<section class="scr" id="s5"><h2>Từ bé xíu đến giờ…</h2><div class="ph"><div class="pol"><img src="images/k.jpg" alt="Ảnh hồi mẫu giáo"><span>Hồi mẫu giáo</span></div><div class="pol"><img src="images/m.jpg" alt="Ảnh bây giờ"><span>Bây giờ</span></div></div><p class="sub">Vẫn là hai đứa này, chỉ khác là cao hơn thôi 😄</p><button class="btn" id="re">Chơi lại từ đầu</button></section>
+<button id="mus" class="mus" aria-label="Bật hoặc tắt nhạc" aria-pressed="false"><span id="musicIcon">🔇</span><span class="music-visualizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button>
+<script src="script.js"></script>
+</body>
+</html>
